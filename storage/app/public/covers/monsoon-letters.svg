@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" role="img" aria-labelledby="title">
+  <title id="title">Letters from the Monsoon by Maya Linden</title>
+  <defs>
+    <linearGradient id="rain" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#434e74"/><stop offset="1" stop-color="#c68279"/></linearGradient>
+  </defs>
+  <rect width="420" height="620" fill="url(#rain)"/>
+  <g stroke="#d9d5dc" stroke-opacity=".45" stroke-width="3">
+    <path d="m63 122-18 55m81-81-18 56m94-47-18 55m92-86-18 55m84-24-18 55M88 248l-18 55m101-39-18 55m110-72-18 55m103-42-18 55M39 368l-18 55m106-48-18 55m112-79-18 55m109-40-18 55m74-7-18 55"/>
+  </g>
+  <path d="M79 322 210 236l131 86v128H79z" fill="#f0dfc2"/>
+  <path d="m79 322 131 88 131-88" fill="none" stroke="#bd8e72" stroke-width="4"/>
+  <path d="M210 410v40" stroke="#bd8e72" stroke-width="4"/>
+  <path d="M122 275h176" stroke="#f7e9d3" stroke-opacity=".58"/>
+  <text x="210" y="117" text-anchor="middle" fill="#fff3df" font-family="Georgia,serif" font-size="43">LETTERS FROM</text>
+  <text x="210" y="169" text-anchor="middle" fill="#fff3df" font-family="Georgia,serif" font-size="47">THE MONSOON</text>
+  <text x="210" y="586" text-anchor="middle" fill="#fff3df" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">MAYA LINDEN</text>
+</svg>

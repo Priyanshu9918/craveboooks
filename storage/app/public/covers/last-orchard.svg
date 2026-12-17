@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" role="img" aria-labelledby="title">
+  <title id="title">The Last Orchard by Maya Linden</title>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d89d68"/><stop offset="1" stop-color="#274b3b"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#ffe5a3"/><stop offset="1" stop-color="#f0b86d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="420" height="620" fill="url(#field)"/>
+  <circle cx="220" cy="238" r="142" fill="url(#sun)"/>
+  <path d="M0 418c95-38 162 18 240-7s118-16 180 5v204H0z" fill="#213d32"/>
+  <g fill="#375c42">
+    <path d="M36 442V278h20v164zm-28-147 38-60 39 60zM106 448V256h23v192zm-34-168 46-77 49 77zM270 454V270h20v184zm-30-156 40-65 42 65zM348 450V247h24v203zm-35-172 47-81 47 81z"/>
+  </g>
+  <g fill="#e6b77c"><circle cx="63" cy="307" r="7"/><circle cx="136" cy="302" r="8"/><circle cx="294" cy="326" r="7"/><circle cx="374" cy="295" r="8"/></g>
+  <path d="M34 72h352M34 548h352" stroke="#f7e6ce" stroke-opacity=".7"/>
+  <text x="210" y="151" text-anchor="middle" fill="#fff4de" font-family="Georgia,serif" font-size="54">THE LAST</text>
+  <text x="210" y="211" text-anchor="middle" fill="#fff4de" font-family="Georgia,serif" font-size="54">ORCHARD</text>
+  <text x="210" y="586" text-anchor="middle" fill="#fff4de" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">MAYA LINDEN</text>
+</svg>
